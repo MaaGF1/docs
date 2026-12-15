@@ -17,3 +17,4 @@
 4. [打灰-刷彩蛋](./tutorial/resource/自动打灰.md)
 5. [打灰-炸山](./tutorial/resource/DLZ版自动灰域.md)
 6. [循演战役](./tutorial/rescue/循演战役.md)
+7. [后台点击（Luna）](./advanced/后台点击.md)

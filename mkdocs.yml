@@ -69,6 +69,7 @@ nav:
     - 循演战役: tutorial/rescue/循演战役.md
   - 进阶指南:
     - 虚拟显示器: advanced/虚拟显示器.md
+    - 后台点击（Luna）: advanced/后台点击.md
 
 markdown_extensions:
   - admonition
